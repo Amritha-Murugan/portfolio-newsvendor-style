@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amritha M | Demand forecasting and supply chain analytics</title>
+<meta name="description" content="Amritha M, M.Sc. Data Sciences student in Coimbatore. Demand forecasting for perishable goods, published in Array (Elsevier), 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#F6F7F9}
+a{color:#17203A}a:hover{color:#1F6F78}a:focus-visible,input:focus-visible{outline:3px solid #1F6F78;outline-offset:3px}
+input[type=range]{width:100%;accent-color:#17203A;height:28px;cursor:grab}input[type=range]:active{cursor:grabbing}
+@property --n{syntax:'<integer>';inherits:false;initial-value:0}
+.nv-ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s ease}.nv-ul:hover{background-size:100% 1.5px}
+.nv-q{transition:transform .55s cubic-bezier(.2,.8,.2,1)}.nv-pre{display:none}.nv-w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.nv-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}.nv-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(23,32,58,.5)}
+.nv-btn{transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s}.nv-btn:hover{transform:translateY(-2px) scale(1.03)}
+@media (prefers-reduced-motion:no-preference){
+.nv-pre{display:flex;animation:nv-up .8s cubic-bezier(.75,0,.2,1) 1.6s both}.nv-cnt{animation:nv-n 1.4s cubic-bezier(.3,0,.2,1) both;counter-reset:n var(--n)}.nv-cnt::after{content:counter(n) '%'}
+.nv-w>span{display:inline-block;animation:nv-rise 1s cubic-bezier(.2,.8,.2,1) both}.nv-fade{animation:nv-fade .9s ease both}
+.nv-curve{stroke-dasharray:1;animation:nv-draw 1.6s ease-in-out 2s both}.nv-area{animation:nv-fade 1s ease 3s both}.nv-ql{transform-box:fill-box;transform-origin:top;animation:nv-drop .8s cubic-bezier(.2,.8,.2,1) 3.3s both}
+@keyframes nv-up{to{transform:translateY(-100%);visibility:hidden}}@keyframes nv-n{to{--n:100}}@keyframes nv-rise{from{transform:translateY(115%) rotate(4deg)}}@keyframes nv-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes nv-fade{from{opacity:0;transform:translateY(16px)}}@keyframes nv-drop{from{transform:scaleY(0)}}
+@supports (animation-timeline:view()){
+.nv-rv{animation:nv-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 80%}.nv-step{animation:nv-lit linear both;animation-timeline:view();animation-range:entry 50% cover 45%}
+.nv-bar{transform-origin:top;animation:nv-grow linear both;animation-timeline:view();animation-range:entry 40% exit 40%}.nv-par{animation:nv-par linear both;animation-timeline:view()}
+.nv-head{animation:nv-head linear both;animation-timeline:scroll(root);animation-range:0 220px}.nv-sink{animation:nv-sink linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
+@keyframes nv-reveal{from{clip-path:inset(0 0 100% 0);transform:translateY(48px)}}@keyframes nv-lit{from{opacity:.2;transform:translateX(-20px)}}@keyframes nv-grow{from{transform:scaleY(0)}}@keyframes nv-par{from{transform:scale(1.18) translateY(-7%)}to{transform:scale(1.18) translateY(7%)}}
+@keyframes nv-head{to{background:rgba(246,247,249,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 #D5DBE5}}@keyframes nv-sink{to{transform:scale(.94);filter:brightness(.92)}}}}
+</style>
+</head>
+<body>
+<div style="font-family:'Public Sans',sans-serif;color:#17203A;background:#F6F7F9;background-image:linear-gradient(#E4E8EF 1px,transparent 1px),linear-gradient(90deg,#E4E8EF 1px,transparent 1px);background-size:32px 32px;min-height:100vh">
+
+<div class="nv-pre" aria-hidden="true" style="position:fixed;inset:0;z-index:60;background:#17203A;color:#F6F7F9;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,64px);box-sizing:border-box">
+<p style="margin:0 0 8px;font-size:16px;color:#A9B4CC">Fitting the model</p>
+<p class="nv-cnt" style="margin:0;font-family:Newsreader,serif;font-size:clamp(96px,16vw,220px);line-height:.85;letter-spacing:-0.04em"></p>
+</div>
+
+<header class="nv-head" style="position:sticky;top:0;z-index:30">
+<div style="max-width:1200px;margin:0 auto;padding:18px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
+<a href="#top" style="font-family:Newsreader,serif;font-size:22px;font-weight:600;text-decoration:none">Amritha M</a>
+<nav aria-label="Sections" style="display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;align-items:center">
+<a class="nv-ul" href="#paper" style="text-decoration:none">Paper</a>
+<a class="nv-ul" href="#projects" style="text-decoration:none">Projects</a>
+<a class="nv-ul" href="#journey" style="text-decoration:none">Journey</a>
+<a class="nv-ul" href="#toolkit" style="text-decoration:none">Toolkit</a>
+<a class="nv-btn" href="#contact" style="text-decoration:none;padding:10px 18px;background:#17203A;color:#F6F7F9;border-radius:999px">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="max-width:1200px;margin:0 auto;padding:48px clamp(20px,5vw,64px) 80px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 400px;min-width:0">
+<h1 aria-label="How much should a shop order?" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(44px,6vw,84px);line-height:1.02;letter-spacing:-0.02em;margin:0 0 28px"><span class="nv-w" aria-hidden="true"><span style="animation-delay:1.9s">How</span></span> <span class="nv-w" aria-hidden="true"><span style="animation-delay:1.97s">much</span></span> <span class="nv-w" aria-hidden="true"><span style="animation-delay:2.04s">should</span></span> <span class="nv-w" aria-hidden="true"><span style="animation-delay:2.11s">a</span></span> <span class="nv-w" aria-hidden="true"><span style="animation-delay:2.18s">shop</span></span> <span class="nv-w" aria-hidden="true"><span style="animation-delay:2.25s">order?</span></span></h1>
+<p class="nv-fade" style="font-family:Newsreader,serif;font-size:22px;line-height:1.5;margin:0 0 20px;max-width:30em;animation-delay:2.5s">Too little and the shelf sits empty. Too much and the stock spoils. I'm Amritha, an M.Sc. Data Sciences student in Coimbatore, and I build demand forecasts for perishable goods that land in between.</p>
+<p class="nv-fade" style="font-size:16px;line-height:1.6;color:#4A5468;margin:0 0 32px;max-width:34em;animation-delay:2.65s">Looking for an internship in demand forecasting, inventory optimisation or supply chain analytics.</p>
+<div class="nv-fade" style="display:flex;flex-wrap:wrap;gap:12px;animation-delay:2.8s">
+<a class="nv-btn" href="#paper" style="padding:14px 22px;background:#17203A;color:#F6F7F9;border-radius:999px;text-decoration:none;font-weight:600">Read about the paper</a>
+<a class="nv-btn" href="#contact" style="padding:14px 22px;border:1.5px solid #17203A;border-radius:999px;text-decoration:none;font-weight:600">Email me</a>
+</div>
+</div>
+
+<figure class="nv-fade" style="flex:1 1 460px;min-width:0;margin:0;background:#FFFFFF;border:1px solid #D5DBE5;border-radius:20px;padding:28px;animation-delay:1.85s">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px">
+<p style="margin:0;font-size:15px;color:#4A5468">Recommended order</p>
+<p aria-live="polite" style="margin:0;font-family:Newsreader,serif;font-size:44px;font-weight:500;line-height:1"><span id="nv-q">135</span> units</p>
+</div>
+<svg viewBox="0 0 600 260" role="img" aria-label="Demand curve with the order quantity marked" style="width:100%;height:auto;display:block;overflow:visible">
+<g class="nv-area"><path id="nv-left" d="" fill="#1F6F78" fill-opacity="0.18"></path><path id="nv-right" d="" fill="#C9731A" fill-opacity="0.22"></path></g>
+<path class="nv-curve" pathLength="1" id="nv-curve" d="" fill="none" stroke="#17203A" stroke-width="2"></path>
+<line x1="0" y1="232" x2="600" y2="232" stroke="#AEB6C4" stroke-width="1"></line>
+<g class="nv-q" id="nv-qline"><g class="nv-ql"><line x1="0" y1="14" x2="0" y2="232" stroke="#17203A" stroke-width="2" stroke-dasharray="5 4"></line><circle cx="0" cy="14" r="6" fill="#17203A"></circle></g></g>
+<text id="nv-ll" x="200" y="252" font-size="13" fill="#1F6F78" font-family="Public Sans" text-anchor="middle">leftover stock, may spoil</text>
+<text id="nv-rl" x="500" y="252" font-size="13" fill="#9A5410" font-family="Public Sans" text-anchor="middle">empty shelf</text>
+</svg>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px">
+<label style="font-size:14px;line-height:1.4;color:#4A5468">Lost profit from an empty shelf: <strong style="color:#17203A">₹<span id="nv-cu-v">6</span></strong> a unit
+<input type="range" min="1" max="20" step="1" id="nv-cu" value="6"></label>
+<label style="font-size:14px;line-height:1.4;color:#4A5468">Cost of a spoiled unit: <strong style="color:#17203A">₹<span id="nv-co-v">2</span></strong>
+<input type="range" min="1" max="20" step="1" id="nv-co" value="2"></label>
+</div>
+<figcaption style="font-size:14px;line-height:1.55;color:#4A5468;margin-top:16px">Drag the costs. This is the newsvendor rule from my paper: order up to the point where the chance of running out matches the cost of running out. Right now there's a <span id="nv-so">25</span>% chance the shelf empties.</figcaption>
+</figure>
+</section>
+
+<section id="paper" style="background:#17203A;color:#F6F7F9">
+<div style="max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:56px">
+<div style="flex:1 1 420px;min-width:0">
+<p style="margin:0 0 16px;font-size:15px;color:#A9B4CC">Published in Array (Elsevier), 2026, article 101457, open access</p>
+<h2 class="nv-rv" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,3.6vw,48px);line-height:1.12;margin:0 0 24px">EvoBoost: leakage-free demand forecasting for cold-chain inventory</h2>
+<p style="font-family:Newsreader,serif;font-size:20px;line-height:1.55;color:#D7DDEA;margin:0 0 32px;max-width:32em">Cold-chain goods spoil fast, so the pipeline never peeks at future data. Its forecasts become order quantities that cut spoilage and avoid stockouts.</p>
+<a class="nv-btn" href="https://doi.org/10.1016/j.array.2026.101457" style="display:inline-block;padding:14px 22px;background:#F6F7F9;color:#17203A;border-radius:999px;text-decoration:none;font-weight:600">Read the paper on Elsevier</a>
+</div>
+<div style="flex:1 1 420px;min-width:0;position:relative;padding-left:28px">
+<span class="nv-bar" aria-hidden="true" style="position:absolute;left:0;top:0;bottom:0;width:3px;background:#7FB8BF;border-radius:3px"></span>
+<ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column">
+<li class="nv-step" style="display:flex;gap:20px;padding:20px 0;border-top:1px solid #34406A"><span style="font-family:Newsreader,serif;font-size:28px;color:#7FB8BF;min-width:28px">1</span><div><p style="margin:0 0 4px;font-weight:600;font-size:17px">Keep the future out</p><p style="margin:0;color:#C3CBDC;line-height:1.55;font-size:15px">Time-ordered splits, so no feature leaks tomorrow's demand into today's model.</p></div></li>
+<li class="nv-step" style="display:flex;gap:20px;padding:20px 0;border-top:1px solid #34406A"><span style="font-family:Newsreader,serif;font-size:28px;color:#7FB8BF;min-width:28px">2</span><div><p style="margin:0 0 4px;font-weight:600;font-size:17px">Let evolution pick the features</p><p style="margin:0;color:#C3CBDC;line-height:1.55;font-size:15px">A genetic algorithm (DEAP) chooses which inputs the models see.</p></div></li>
+<li class="nv-step" style="display:flex;gap:20px;padding:20px 0;border-top:1px solid #34406A"><span style="font-family:Newsreader,serif;font-size:28px;color:#7FB8BF;min-width:28px">3</span><div><p style="margin:0 0 4px;font-weight:600;font-size:17px">Stack three boosters</p><p style="margin:0;color:#C3CBDC;line-height:1.55;font-size:15px">XGBoost, LightGBM and CatBoost, combined by a linear regression meta-learner.</p></div></li>
+<li class="nv-step" style="display:flex;gap:20px;padding:20px 0;border-top:1px solid #34406A;border-bottom:1px solid #34406A"><span style="font-family:Newsreader,serif;font-size:28px;color:#7FB8BF;min-width:28px">4</span><div><p style="margin:0 0 4px;font-weight:600;font-size:17px">Turn forecasts into orders</p><p style="margin:0;color:#C3CBDC;line-height:1.55;font-size:15px">A censored-demand newsvendor model. SHAP shows the drivers: temperature deviation, transit time and seasonality.</p></div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="projects" style="max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px)">
+<h2 class="nv-rv" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,3.6vw,48px);margin:0 0 12px">Other projects</h2>
+<p style="margin:0 0 40px;color:#4A5468;font-size:16px">Keep scrolling: they stack up like orders on a desk.</p>
+<div style="display:flex;flex-direction:column;gap:28px">
+<article class="nv-card nv-sink" style="position:sticky;top:96px;background:#FFFFFF;border:1px solid #D5DBE5;border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:20px 56px;min-height:220px;box-sizing:border-box"><div style="flex:1 1 300px;min-width:0"><p style="margin:0 0 10px;font-size:14px;color:#5A6479">Data mining for logistics, 3 months</p><h3 style="font-family:Newsreader,serif;font-size:clamp(28px,3vw,40px);font-weight:500;margin:0;line-height:1.1">Market Basket Analysis</h3></div><div style="flex:1 1 360px;min-width:0"><p style="margin:0 0 14px;line-height:1.65;font-size:16px">Apriori on warehouse transactions to find which SKUs ship together. The rules feed bundling, slotting, cross-docking and order consolidation.</p><p style="margin:0;font-size:14px;color:#1F6F78;font-weight:600">Python, mlxtend, matplotlib</p></div></article>
+<article class="nv-card nv-sink" style="position:sticky;top:120px;background:#EEF3F8;border:1px solid #D5DBE5;border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:20px 56px;min-height:220px;box-sizing:border-box"><div style="flex:1 1 300px;min-width:0"><p style="margin:0 0 10px;font-size:14px;color:#5A6479">Mining, clustering and recommenders, 4 months</p><h3 style="font-family:Newsreader,serif;font-size:clamp(28px,3vw,40px);font-weight:500;margin:0;line-height:1.1">E-Commerce Recommender</h3></div><div style="flex:1 1 360px;min-width:0"><p style="margin:0 0 14px;line-height:1.65;font-size:16px">TF-IDF and cosine similarity for recommendations, purchase-intent models, and K-Means and DBSCAN customer segments from clickstream data.</p><p style="margin:0;font-size:14px;color:#1F6F78;font-weight:600">Python, scikit-learn, TF-IDF</p></div></article>
+<article class="nv-card nv-sink" style="position:sticky;top:144px;background:#E3EBF3;border:1px solid #CBD4E1;border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:20px 56px;min-height:220px;box-sizing:border-box"><div style="flex:1 1 300px;min-width:0"><p style="margin:0 0 10px;font-size:14px;color:#4F5A6E">Probabilistic modelling for health, 6 months</p><h3 style="font-family:Newsreader,serif;font-size:clamp(28px,3vw,40px);font-weight:500;margin:0;line-height:1.1">Quantum Bayesian Network</h3></div><div style="flex:1 1 360px;min-width:0"><p style="margin:0 0 14px;line-height:1.65;font-size:16px">A predictive Bayesian network across 20 symptom variables, built with quantum computing principles and applied to COVID-19 outcomes.</p><p style="margin:0;font-size:14px;color:#195A62;font-weight:600">Bayesian networks, quantum computing</p></div></article>
+<article class="nv-card" style="position:sticky;top:168px;background:#17203A;color:#F6F7F9;border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-wrap:wrap;gap:20px 56px;min-height:220px;box-sizing:border-box"><div style="flex:1 1 300px;min-width:0"><p style="margin:0 0 10px;font-size:14px;color:#A9B4CC">KNIME classification, 2 months</p><h3 style="font-family:Newsreader,serif;font-size:clamp(28px,3vw,40px);font-weight:500;margin:0;line-height:1.1">Dry Bean Classification</h3></div><div style="flex:1 1 360px;min-width:0"><p style="margin:0 0 14px;line-height:1.65;font-size:16px;color:#D7DDEA">A full KNIME workflow from raw Excel to scored models. Logistic regression beat random forest and decision tree with 98% accuracy.</p><p style="margin:0;font-size:14px;color:#7FB8BF;font-weight:600">KNIME Analytics Platform</p></div></article>
+</div>
+</section>
+
+<section id="journey" style="background:#FFFFFF;border-top:1px solid #D5DBE5;border-bottom:1px solid #D5DBE5">
+<div style="max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:56px">
+<div style="flex:1 1 300px;min-width:0">
+<h2 class="nv-rv" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,3.6vw,48px);margin:0 0 20px">From pure maths to supply chains</h2>
+<div style="width:100%;max-width:340px;aspect-ratio:4/5;overflow:hidden;border-radius:16px"><img class="nv-par" src="amritha-headshot.jpg" alt="Amritha M in a navy blazer" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div>
+</div>
+<div style="flex:2 1 480px;min-width:0;display:flex;flex-direction:column">
+<div class="nv-step" style="display:flex;flex-wrap:wrap;gap:8px 32px;padding:28px 0;border-top:1px solid #D5DBE5"><p style="margin:0;width:150px;color:#5A6479;font-size:15px">May to Jun 2026</p><div style="flex:1 1 300px"><h3 style="margin:0 0 8px;font-size:19px">Supply Chain Management Intern, Garuda Aerospace</h3><p style="margin:0;line-height:1.6;color:#4A5468">Analysed inventory, procurement and logistics data to find ordering and delivery gaps, followed up with vendors, and wrote the reports planning ran on.</p></div></div>
+<div class="nv-step" style="display:flex;flex-wrap:wrap;gap:8px 32px;padding:28px 0;border-top:1px solid #D5DBE5"><p style="margin:0;width:150px;color:#5A6479;font-size:15px">2025 to now</p><div style="flex:1 1 300px"><h3 style="margin:0 0 8px;font-size:19px">M.Sc. Data Sciences, Logistics and Supply Chain, Amrita Vishwa Vidyapeetham</h3><p style="margin:0;line-height:1.6;color:#4A5468">Ensemble forecasting, data mining and recommender systems. Presented "Are Your Tears Really Worth It?" on campus.</p></div></div>
+<div class="nv-step" style="display:flex;flex-wrap:wrap;gap:8px 32px;padding:28px 0;border-top:1px solid #D5DBE5;border-bottom:1px solid #D5DBE5"><p style="margin:0;width:150px;color:#5A6479;font-size:15px">2022 to 2025</p><div style="flex:1 1 300px"><h3 style="margin:0 0 8px;font-size:19px">B.Sc. Mathematics, The Gandhigram Rural Institute</h3><p style="margin:0;line-height:1.6;color:#4A5468">CGPA 9.2. Selected for the MTTS Programme 2024 at the Central University of Tamil Nadu, finished the MTTS foundation course in 2023, and attended quantum computing workshops.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="toolkit" style="max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px)">
+<h2 class="nv-rv" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,3.6vw,48px);margin:0 0 40px">Toolkit</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px">
+<div class="nv-step"><h3 style="margin:0 0 12px;font-size:17px">Supply chain analytics</h3><p style="margin:0;line-height:1.75;color:#4A5468">Demand forecasting, inventory optimisation, cold-chain logistics, market basket, warehouse slotting, cross-docking, risk modelling, root cause analysis</p></div>
+<div class="nv-step"><h3 style="margin:0 0 12px;font-size:17px">Machine learning</h3><p style="margin:0;line-height:1.75;color:#4A5468">Ensemble methods, classification, clustering, recommenders, SHAP explainability, Bayesian networks</p></div>
+<div class="nv-step"><h3 style="margin:0 0 12px;font-size:17px">Data mining</h3><p style="margin:0;line-height:1.75;color:#4A5468">Apriori, K-Means, DBSCAN, OPTICS, TF-IDF, cosine similarity</p></div>
+<div class="nv-step"><h3 style="margin:0 0 12px;font-size:17px">Languages and tools</h3><p style="margin:0;line-height:1.75;color:#4A5468">Python, pandas, scikit-learn, XGBoost, LightGBM, CatBoost, DEAP, SHAP, R, MATLAB, Java, C++, LaTeX, KNIME</p></div>
+</div>
+</section>
+
+<section id="contact" style="background:#1F6F78;color:#F6F7F9">
+<div style="max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px)">
+<h2 class="nv-rv" style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(36px,4.4vw,60px);line-height:1.05;margin:0 0 20px;max-width:16em">Hiring for forecasting or supply chain analytics?</h2>
+<p style="margin:0 0 40px;font-size:18px;line-height:1.6;color:#DCEFF0;max-width:32em">I'd love to hear about it, or just talk data. Based in Coimbatore, Tamil Nadu. I speak English, Tamil, Malayalam and Hindi.</p>
+<a class="nv-ul" href="mailto:amritamurugan1234@gmail.com" style="font-family:Newsreader,serif;font-size:clamp(26px,4.4vw,56px);color:#F6F7F9;text-decoration:none;word-break:break-word;padding-bottom:6px">amritamurugan1234@gmail.com</a>
+<p style="margin:24px 0 0;font-size:18px"><a class="nv-ul" href="tel:+919447067924" style="color:#F6F7F9;text-decoration:none">+91 94470 67924</a></p>
+</div>
+</section>
+</div>
+<script>
+(function(){
+var mu=120,sd=22,x0=40,x1=200;
+function inv(p){var q=p<.5?p:1-p,t=Math.sqrt(-2*Math.log(q));var z=t-(2.515517+.802853*t+.010328*t*t)/(1+1.432788*t+.189269*t*t+.001308*t*t*t);return p<.5?-z:z;}
+function X(v){return (v-x0)/(x1-x0)*600;}function Y(v){return 232-Math.exp(-.5*Math.pow((v-mu)/sd,2))*210;}
+function pts(a,b){var o=[];for(var v=a;v<=b+.001;v++)o.push(X(v).toFixed(1)+' '+Y(v).toFixed(1));return o;}
+var $=function(i){return document.getElementById(i);};
+$('nv-curve').setAttribute('d','M'+pts(x0,x1).join(' L'));
+function update(){var cu=+$('nv-cu').value,co=+$('nv-co').value,p=cu/(cu+co);
+var Q=Math.round(mu+inv(Math.min(.995,Math.max(.005,p)))*sd),qx=X(Q);
+$('nv-left').setAttribute('d','M0 232 L'+pts(x0,Q).join(' L')+' L'+qx.toFixed(1)+' 232 Z');
+$('nv-right').setAttribute('d','M'+qx.toFixed(1)+' 232 L'+pts(Q,x1).join(' L')+' L600 232 Z');
+$('nv-qline').style.transform='translateX('+qx.toFixed(1)+'px)';
+$('nv-ll').setAttribute('x',Math.max(90,Math.min(qx-90,420)));$('nv-rl').setAttribute('x',Math.min(540,Math.max(qx+60,180)));
+$('nv-q').textContent=Q;$('nv-so').textContent=Math.round((1-p)*100);$('nv-cu-v').textContent=cu;$('nv-co-v').textContent=co;}
+$('nv-cu').addEventListener('input',update);$('nv-co').addEventListener('input',update);update();
+})();
+</script>
+</body>
+</html>
